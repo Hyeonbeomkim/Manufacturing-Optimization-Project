@@ -1,0 +1,5 @@
+Scenario,Main Waiting Bottleneck,Waiting Time
+Baseline,Assembly.Queue,36.05443288771345
+Scenario 1,Machining.Queue,8.021212345409946
+Scenario 2,Machining.Queue,8.496453594225652
+Scenario 3,Assembly.Queue,4.585032359304477
